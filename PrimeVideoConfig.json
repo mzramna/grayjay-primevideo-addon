@@ -1,0 +1,37 @@
+{
+  "name": "Prime Video Add-on (dev)",
+  "description": "Experiment: Grayjay source for Amazon Prime Video",
+  "author": "mzramna",
+  "authorUrl": "https://github.com/mzramna",
+  "platformUrl": "https://www.primevideo.com",
+  "sourceUrl": "https://raw.githubusercontent.com/mzramna/grayjay-primevideo-addon/main/PrimeVideoConfig.json",
+  "scriptUrl": "./PrimeVideoScript.js",
+  "repositoryUrl": "https://github.com/mzramna/grayjay-primevideo-addon",
+  "version": 1,
+  "id": "8b2f4c1d-6e7a-4f3b-9c2d-5a1e8f7b3c90",
+  "scriptSignature": "",
+  "scriptPublicKey": "",
+  "packages": [
+    "Http",
+    "Utilities"
+  ],
+  "packagesOptional": [
+    "HttpImp"
+  ],
+  "allowEval": false,
+  "allowUrls": [
+    ".primevideo.com",
+    ".amazon.com",
+    ".media-amazon.com",
+    ".aiv-cdn.net",
+    ".aiv-cdn.com",
+    ".amazonaws.com"
+  ],
+  "authentication": {
+    "loginUrl": "https://www.primevideo.com/",
+    "cookiesToFind": [
+      "session-id"
+    ],
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  }
+}
