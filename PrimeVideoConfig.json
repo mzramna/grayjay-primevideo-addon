@@ -24,8 +24,7 @@
     ".amazon.com",
     ".media-amazon.com",
     ".aiv-cdn.net",
-    ".aiv-cdn.com",
-    ".amazonaws.com"
+    ".aiv-cdn.com"
   ],
   "authentication": {
     "loginUrl": "https://www.primevideo.com/",

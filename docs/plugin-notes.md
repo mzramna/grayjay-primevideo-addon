@@ -4,6 +4,8 @@ Estado: pesquisa feita em dezembro de 2026. Nada foi executado no app.
 
 Amazon nao publica uma API estavel do Prime Video. Os dados abaixo vem de addons Kodi de comunidade, que fazem engenharia reversa. Hosts e parametros podem mudar por regiao e por conta.
 
+> **Aviso:** os endpoints do cliente mais recente migraram para PRS. O fluxo CDP legado abaixo e a versao do `GetAppStartupConfig` (v2 vs v3) precisam ser validados com HAR sanitizado antes de qualquer implementacao.
+
 ## Fluxo de reproducao observado
 
 1. Descobrir regiao e marketplace:

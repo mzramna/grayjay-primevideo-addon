@@ -32,6 +32,15 @@ Detalhes de endpoints, cookies e riscos: [docs/plugin-notes.md](docs/plugin-note
 
 A reproducao Widevine precisa do app Android, ou de um build desktop com Widevine.
 
+## Decisões do projeto
+
+- Uso pessoal. O dono aceita o risco de violar os termos de uso do Prime Video e da Amazon.
+- User-Agent: UA generico de Chrome mantido por decisao do dono. O risco esta ligado as regras de "Agentes" das Condicoes de Uso da Amazon.
+- O HAR sera sanitizado antes de uso (sem cookies, tokens, IDs de conta ou aparelho).
+- Publicacao no catalogo da comunidade e decisao futura, com gate na ultima fase.
+- Desktop alvo: Linux, com CDM do sistema ou `--widevine-cdm-path`.
+- Fora de escopo: download, cast, falsificar dispositivo ou capacidade, automatizar login, 2FA ou captcha.
+
 ## Aviso legal
 
 Projeto nao oficial. Nao afiliado a Amazon. Prime Video e marca da Amazon. Use so com uma conta que voce possui.
