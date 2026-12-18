@@ -2,3 +2,9 @@ node_modules/
 .DS_Store
 *.log
 .env
+
+# Capturas de rede podem conter cookies e tokens: nunca versionar HAR bruto
+*.har
+*.har.json
+captures/
+har/
